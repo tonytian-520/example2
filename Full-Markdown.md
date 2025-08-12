@@ -22,6 +22,11 @@ addline4
 addline4
 addline4
 addline4
+<<<<<<< HEAD
+=======
+
+feat:增加一个段落
+>>>>>>> feat/add-paragraph
 
 fix:调整版面、删除上次增加段落
 Alt-H1
