@@ -11,7 +11,7 @@
 Alternatively, for H1 and H2, an underline-ish style:
 
 chore:addline
-<<<<<<< HEAD
+
 addline5
 addline5
 addline5
@@ -22,8 +22,8 @@ addline4
 addline4
 addline4
 addline4
->>>>>>> master
 
+fix:调整版面、删除上次增加段落
 Alt-H1
 ======
 
