@@ -11,11 +11,18 @@
 Alternatively, for H1 and H2, an underline-ish style:
 
 chore:addline
+<<<<<<< HEAD
 addline5
 addline5
 addline5
 addline5
 addline5
+=======
+addline4
+addline4
+addline4
+addline4
+>>>>>>> master
 
 Alt-H1
 ======
